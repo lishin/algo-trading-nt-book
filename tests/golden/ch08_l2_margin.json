@@ -1,0 +1,12 @@
+{
+  "l2_default_fill": {
+    "fills": 8,
+    "final_usdt": 49811.05,
+    "positions": 4
+  },
+  "l2_partial_fill_rebate": {
+    "fills": 8,
+    "final_usdt": 49921.0,
+    "positions": 4
+  }
+}

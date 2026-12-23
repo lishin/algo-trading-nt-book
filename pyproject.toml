@@ -1,0 +1,25 @@
+[project]
+name = "algo-trading-nt-book"
+version = "0.1.0"
+description = "Companion code for 'Algorithmic Trading with NautilusTrader' (unofficial guide)"
+requires-python = ">=3.13,<3.16"
+dependencies = [
+  # Pinned: NautilusTrader 2.x is still a pre-release on PyPI (Dec 2026). Bump to 2.0.x final before publication.
+  "nautilus_trader[ib]==2.0.0rc9",
+  "numpy", "scipy", "pandas", "polars", "pyarrow",
+  "statsmodels", "arch", "matplotlib", "jupyter",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "hypothesis", "ruff"]
+
+[tool.uv]
+prerelease = "allow"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+  "live: requires paper/testnet credentials (not run in CI)",
+  "network: requires outbound internet access (skipped when offline)",
+]

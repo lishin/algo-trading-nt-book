@@ -1,0 +1,16 @@
+{
+  "ann_vol": 0.0,
+  "cagr": 0.0,
+  "calmar": 0.0,
+  "gain_to_pain": "inf",
+  "max_drawdown": 0.0,
+  "nautilus_sharpe": null,
+  "nautilus_sortino": null,
+  "pnl_total": 62.81,
+  "profit_factor": null,
+  "sharpe": 0.0,
+  "sortino": 0.0,
+  "total_return": 0.0,
+  "ulcer_index": 0.0,
+  "win_rate": 0.0
+}

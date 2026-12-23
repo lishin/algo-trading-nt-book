@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install Python 3.13 and dependencies
+        run: |
+          uv python install 3.13
+          uv sync
+      - name: Lint with ruff
+        run: uv run ruff check book_lib examples strategies configs tests scripts data/scripts
+      - name: Run offline unit & deterministic strategy tests
+        run: uv run pytest -q -m "not live and not network"

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.env
+data/raw/
+data/catalog/
+_book/
+.quarto/
+*.log
+.DS_Store

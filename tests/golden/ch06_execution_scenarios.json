@@ -1,0 +1,17 @@
+{
+  "bracket_base": {
+    "fills": 28,
+    "final_usdt": 100150.26,
+    "positions": 14
+  },
+  "trailing_slippage_latency": {
+    "fills": 9,
+    "final_usdt": 100330.64,
+    "positions": 3
+  },
+  "twap_trailing": {
+    "fills": 15,
+    "final_usdt": 100218.28,
+    "positions": 3
+  }
+}
